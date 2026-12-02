@@ -3,6 +3,7 @@ Albertina Museum,https://sammlungenonline.albertina.at/,
 American Philosophical Society,https://diglib.amphilsoc.org/,"Scientific-history, manuscripts, indigenous-languages, anthropology-fieldnotes, correspondence, maps, revolutionary-era, journals, archives, photographs"
 Amherst College,https://acdc.amherst.edu/view/asc,"Digitized historical manuscripts, books, audio, videos, photographs, and institutional records."
 Archives municipales de Niort,https://www.vivre-a-niort.com/services-publics/archives-municipales/index.html,
+Arquigrafia (University of São Paulo),https://arquigrafia.org.br/explore,
 Art Gallery of Ontario,https://ago.ca/,"Canadian,Indigenous,European,Modern,Contemporary,Photography,Sculpture,Paintings,Drawings,Prints,Miniatures,Installations,Diaspora,Archives,Landscapes "
 Art Institute of Chicago,https://www.artic.edu/collection,"Paintings, sculptures, prints, drawings, textiles, photography, architectural-drawings, antiquities, modern-art, decorative-arts"
 "Art Institute of Chicago, The",https://www.artic.edu/collection,"Paintings, sculptures, prints, drawings, textiles, photography, architectural-drawings, antiquities, modern-art, decorative-arts"
@@ -12,6 +13,7 @@ arthistoricum.net (Heidelberg / SLUB),https://www.arthistoricum.net/,
 Austrian National Library,https://onb.digital/,"Books, newspapers, manuscripts, maps, posters, photographs, musical-scores, papyri, portraits, graphics"
 Bavarian State Library,https://www.digitale-sammlungen.de/en/,"Manuscripts, incunabula, rare-books, maps, newspapers, music, portraits, local-history, bavarica, scans"
 Baylor University,https://digitalcollections-baylor.quartexcollections.com/,"Gospel, correspondence, newspapers, audio, sheet-music, manuscripts, diaries, photographs, transcripts, archives."
+Beethoven-Haus Bonn,https://www.beethoven.de/media/iiif/6208724687388672,
 Belvedere Museum,https://sammlung.belvedere.at,"Austrian, Medieval, Renaissance, Baroque, Biedermeier, Secession, Modernism, Contemporary, Impressionism, Actionism, Feminism, Sculptures, Paintings, Portraits, Landscapes"
 Belvedere Museum (Digital Library),https://digitale-bibliothek.belvedere.at,"Paintings, sculptures, prints, art-history, austrian-art, photographs, monographs, exhibition-catalogs, archives, documentation"
 Bibliothèque de l’EPFL,https://plume.epfl.ch/s/en/page/accueil,
@@ -30,6 +32,7 @@ Cal State University Library,https://archives.calstate.edu/,"University-history,
 "California, University of (Los Angeles)",https://digital.library.ucla.edu/,"Manuscripts, photographs, audio, oral-histories, newspapers, books, maps, archives, ephemera, correspondence"
 "California, University of (Santa Cruz)",https://digitalcollections.library.ucsc.edu/,"Photographs, archives, audio, oral-histories, manuscripts, books, regional, media, correspondence, documentation"
 Cambridge University,https://cudl.lib.cam.ac.uk/,"Manuscripts, rare-books, science, archives, maps, correspondence, incunabula, bindings, fragments, histories"
+Canadiana (CRKN),https://www2-beta.canadiana.ca/catalogue,
 "Cape Town, University of",https://ibali.uct.ac.za/s/ibali/page/welcome,"African-history, oral-histories, photographs, manuscripts, political-activism, language-studies, architecture, mapping, community-records, documentation"
 Cardiff University,https://www.cardiff.ac.uk/special-collections/digital-collections,
 Carnegie Mellon,https://digitalcollections.library.cmu.edu/,"Computing-history, institutional-archives, artificial-intelligence, photographs, research, papers, drama, manuscripts, documentation, history"
@@ -39,6 +42,7 @@ Chester Beatty Library,https://viewer.cbl.ie/viewer/index/,"manuscripts, cuneifo
 "Claremont Colleges,The",https://ccdl.claremont.edu/,"Photographs, manuscripts, rare-books, local-history, botanical-illustrations, regional-planning, correspondence, newspapers, documentation, academic-works"
 Colorado College,https://digitalcc.coloradocollege.edu/,"Theses, photographs, university-records, manuscripts, journals, audio, history, regional, books, artifacts"
 Columbia University,https://library.columbia.edu/libraries/rbml/digitalcollections.html,"Manuscripts, rare-books, oral-histories, photographs, correspondence, architectural-drawings, archives, media, literature, blueprints"
+Connecticut Digital Archive,https://collections.ctdigitalarchive.org/,
 Cornell University,https://digital.library.cornell.edu/catalog/ss:34207883,"Witchcraft-history, photography, maps, labor-relations, agriculture, ornithology-data, manuscripts, rare-books, architectural-drawings, archives"
 Dallas Museum of Art,https://dma.org/art/collection/search,
 Dartmouth University,https://www.library.dartmouth.edu/digital/digital-collections,"Polar-exploration, regional-history, university-archives, manuscripts, maps, oral-histories, photography, shaker-history, correspondence, documentation"
@@ -54,12 +58,15 @@ e-codices - Virtual Manuscript Library of Switzerland,https://www.e-codices.unif
 e-rara,https://www.e-rara.ch/,"Rare-books, prints, maps, incunabula, scientific-treatises, theology, historical-geography, illustrations, early-modern, publications"
 East Carolina University,https://digital.lib.ecu.edu/,"North-carolina, maritime-history, military-history, photographs, oral-histories, maps, manuscripts, university-records, local, documentation"
 Eastern Kentucky University,https://digitalcollections.eku.edu/collections/browse?sort_field=Dublin+Core%2CTitle,"Appalachian-history, university-archives, photographs, oral-histories, genealogy, manuscripts, correspondence, local-records, regional, media"
+eCodicesNL (Medieval Manuscripts in Dutch Collections),https://db.ecodices.nl/search,
 "Edinburgh, University of",https://collections.ed.ac.uk/,"Artworks, instruments, manuscripts, rare-books, archives, photographs, geology, anatomy, history, objects"
+eKultura (Croatia),https://ekultura.hr/?lang=en,
 Emory University,https://digital.library.emory.edu/,"African-american-history, manuscripts, photographs, poetry, theological-texts, print-culture, literature, maps, archives, history"
 Europeana,https://www.europeana.eu/en,"Artworks, photographs, fashion, manuscripts, archives, music, videos, 3d-models, cultural-heritage, newspapers"
 Florida State University Libraries,https://digital.lib.fsu.edu,
 Folger Shakespeare Library,https://digitalcollections.folger.edu/,"Manuscripts, rare-books, theatrical-ephemera, promptbooks, playbills, prints, costumes, letters, early-modern, art"
 Fordham University,https://www.library.fordham.edu/digital/,"Archives, manuscripts, photographs, university-history, periodicals, monographs, records, media, correspondence, local"
+Fragmentarium (Laboratory for Medieval Manuscript Fragments),https://fragmentarium.ms,
 "Fragmentarium, Laboratory for Medieval Manuscript Fragments",https://fragmentarium.ms/,
 "Frick Collection,The",https://digitalcollections.frick.org,"Art-history, photoarchive, exhibition-catalogs, auction-catalogs, artist-monographs, architectural-drawings, provenance-records, drawings, prints, documentation"
 Georgetown University,https://library.georgetown.edu/digitalgeorgetown,"Theses, jesuit-history, diplomacy-archives, records, manuscripts, scholarly-publications, university-history, photographs, maps, audio"
@@ -68,16 +75,19 @@ Georgia State University,https://digitalcollections.library.gsu.edu,"Oral-histor
 "Georgia, University of",https://www.libs.uga.edu/scl/exhibits/digital,"Georgia-history, performing-arts, maps, rare-books, manuscripts, photography, confederate-imprints, costumes, typography, archives"
 "Getty, The",https://www.getty.edu/art/collection/,"Antiquities, paintings, sculptures, drawings, manuscripts, photographs, decorative-arts, illumination, masterworks, prints"
 Ghent University (Belgium),https://libcatalog.ugent.be,"Manuscripts, academic-publications, rare-books, data, thesis-repository, archives, maps, architectural-drawings, prints, records"
+Goethe University Frankfurt,https://sammlungen.ub.uni-frankfurt.de/,
 "Göttingen, University of",https://www.sub.uni-goettingen.de/en/digital-library/digital-resources/,"Manuscripts, incunabula, rare-books, maps, prints, archives, scholarly-publications, data, maps, histories"
 Hamilton College,https://litsdigital.hamilton.edu/collections/hamilton-college-library-digital-collections,"Photographs, university-history, manuscripts, letters, artifacts, books, local-history, textiles, recordings, documentation"
 Harvard Art Museums,https://harvardartmuseums.org/collections,"Paintings, sculptures, photographs, prints, drawings, antiquities, coins, decorative-arts, drawings, artifacts"
 Harvard University,https://curiosity.lib.harvard.edu/,"Manuscripts, pamphlets, photographs, maps, field-notes, legal-documents, archives, cultural-heritage, correspondence, broadsides"
 "Hawaii, University of (Manoa)",https://digital.library.manoa.hawaii.edu,"Hawaiian-heritage, pacific-studies, photographs, manuscripts, maps, languages, oral-histories, books, regional, documentation"
 Heidelberg University Library,https://www.ub.uni-heidelberg.de/en/open-access,"Academic-journals, dissertations, research-data, institutional-repository, monographs, textbooks, serials, metadata, open-science, preprints"
+Heinrich Heine University Düsseldorf,https://digital.ulb.hhu.de/,
 Hoover Institution,https://digitalcollections2.hoover.org/,"Archives, manuscripts, posters, photographs, correspondence, government-documents, pamphlets, diaries, reports, history"
 "Huntington Library, Art Museum, and Botanical Gardens,The",https://hdl.huntington.org/,"Manuscripts, rare-books, photographs, cartography, prints, drawings, architectural-drawings, western-americana, literature, history"
 "Illinois, University of (Urbana-Champaign)",https://metadata.library.illinois.edu/collections?fq%5B%5D=system_keyword_service_key:dls,"Maps, photographs, manuscripts, books, university-records, local-history, scientific-data, postcards, posters, archives"
 Indiana University,https://digitalcollections.iu.edu/,"Folklore, music-scores, manuscripts, photographs, regional-history, books, scientific-data, film-ephemera, archives, maps"
+Institut de France,https://bibnum.institutdefrance.fr/,
 Internet Archive,https://archive.org,"Books, websites, software, video, audio, television, images, concerts, textbooks, microform"
 Johns Hopkins University,https://dlmm.library.jhu.edu,"Medieval-manuscripts, romance-of-the-rose, illumination, codices, transcription, poetry, text-analysis, literature, philology, glosses"
 "Kentucky, University of",https://exploreuk.uky.edu/,"Oral-histories, photographs, state-records, coal-mining, university-archives, manuscripts, letters, diaries, regional-history, maps"
